@@ -1,2 +1,2 @@
 Welcome to the Coffee-Shoppe wiki!
-aaron sucks
+subscribe to philycheatsteak on the youtubes
